@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Bella Cucina</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">Bella Cucina</div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html" class="active">Menu</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <h1>Our Menu</h1>
+        <p>Discover the flavors from around the world</p>
+    </section>
+
+    <section class="menu-section">
+        <div class="container">
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="indian">Indian Cuisine</button>
+                <button class="category-btn" data-category="korean">Korean Cuisine</button>
+                <button class="category-btn" data-category="chinese">Chinese Cuisine</button>
+                <button class="category-btn" data-category="thai">Thai Cuisine</button>
+                <button class="category-btn" data-category="american">American Cuisine</button>
+                <button class="category-btn" data-category="dutch">Dutch Cuisine</button>
+                <button class="category-btn" data-category="german">German Cuisine</button>
+                <button class="category-btn" data-category="uk">UK Cuisine</button>
+            </div>
+
+            <div class="menu-items">
+                <!-- Indian Cuisine -->
+                <div class="menu-item" data-category="indian">
+                    <div class="menu-item-header">
+                        <h3>Butter Chicken</h3>
+                        <span class="price">$16.99</span>
+                    </div>
+                    <p>Tender chicken in a rich, creamy tomato-based curry sauce</p>
+                </div>
+
+                <div class="menu-item" data-category="indian">
+                    <div class="menu-item-header">
+                        <h3>Chicken Biryani</h3>
+                        <span class="price">$17.99</span>
+                    </div>
+                    <p>Fragrant basmati rice with spiced chicken, caramelized onions, and boiled eggs</p>
+                </div>
+
+                <div class="menu-item" data-category="indian">
+                    <div class="menu-item-header">
+                        <h3>Samosa</h3>
+                        <span class="price">$6.99</span>
+                    </div>
+                    <p>Crispy pastries filled with spiced potatoes and peas</p>
+                </div>
+
+                <div class="menu-item" data-category="indian">
+                    <div class="menu-item-header">
+                        <h3>Paneer Tikka Masala</h3>
+                        <span class="price">$15.99</span>
+                    </div>
+                    <p>Creamy tomato-based curry with grilled paneer cheese and aromatic spices</p>
+                </div>
+
+                <div class="menu-item" data-category="indian">
+                    <div class="menu-item-header">
+                        <h3>Lamb Vindaloo</h3>
+                        <span class="price">$18.99</span>
+                    </div>
+                    <p>Spicy Goan curry with tender lamb, vinegar, and Kashmiri chilies</p>
+                </div>
+
+                <div class="menu-item" data-category="indian">
+                    <div class="menu-item-header">
+                        <h3>Vegetable Korma</h3>
+                        <span class="price">$14.99</span>
+                    </div>
+                    <p>Mild, creamy curry with mixed vegetables, coconut, and cashews</p>
+                </div>
+
+                <div class="menu-item" data-category="indian">
+                    <div class="menu-item-header">
+                        <h3>Garlic Naan</h3>
+                        <span class="price">$4.99</span>
+                    </div>
+                    <p>Soft Indian bread topped with garlic, butter, and cilantro</p>
+                </div>
+
+                <div class="menu-item" data-category="indian">
+                    <div class="menu-item-header">
+                        <h3>Gulab Jamun</h3>
+                        <span class="price">$7.99</span>
+                    </div>
+                    <p>Sweet dumplings soaked in rose-flavored syrup</p>
+                </div>
+
+                <!-- Korean Cuisine -->
+                <div class="menu-item" data-category="korean">
+                    <div class="menu-item-header">
+                        <h3>Bulgogi</h3>
+                        <span class="price">$18.99</span>
+                    </div>
+                    <p>Marinated grilled beef with vegetables, served with rice</p>
+                </div>
+
+                <div class="menu-item" data-category="korean">
+                    <div class="menu-item-header">
+                        <h3>Bibimbap</h3>
+                        <span class="price">$15.99</span>
+                    </div>
+                    <p>Mixed rice bowl with vegetables, beef, and fried egg</p>
+                </div>
+
+                <div class="menu-item" data-category="korean">
+                    <div class="menu-item-header">
+                        <h3>Kimchi</h3>
+                        <span class="price">$5.99</span>
+                    </div>
+                    <p>Fermented cabbage with traditional Korean spices</p>
+                </div>
+
+                <!-- Chinese Cuisine -->
+                <div class="menu-item" data-category="chinese">
+                    <div class="menu-item-header">
+                        <h3>Kung Pao Chicken</h3>
+                        <span class="price">$16.99</span>
+                    </div>
+                    <p>Spicy stir-fried chicken with peanuts, vegetables, and chili peppers</p>
+                </div>
+
+                <div class="menu-item" data-category="chinese">
+                    <div class="menu-item-header">
+                        <h3>Sweet and Sour Pork</h3>
+                        <span class="price">$17.99</span>
+                    </div>
+                    <p>Crispy pork in a tangy sweet and sour sauce with pineapple</p>
+                </div>
+
+                <div class="menu-item" data-category="chinese">
+                    <div class="menu-item-header">
+                        <h3>Vegetable Fried Rice</h3>
+                        <span class="price">$12.99</span>
+                    </div>
+                    <p>Wok-tossed rice with mixed vegetables and soy sauce</p>
+                </div>
+
+                <!-- Thai Cuisine -->
+                <div class="menu-item" data-category="thai">
+                    <div class="menu-item-header">
+                        <h3>Pad Thai</h3>
+                        <span class="price">$15.99</span>
+                    </div>
+                    <p>Stir-fried rice noodles with shrimp, tofu, bean sprouts, and tamarind sauce</p>
+                </div>
+
+                <div class="menu-item" data-category="thai">
+                    <div class="menu-item-header">
+                        <h3>Green Curry</h3>
+                        <span class="price">$16.99</span>
+                    </div>
+                    <p>Spicy coconut curry with chicken, bamboo shoots, and Thai basil</p>
+                </div>
+
+                <div class="menu-item" data-category="thai">
+                    <div class="menu-item-header">
+                        <h3>Spring Rolls</h3>
+                        <span class="price">$7.99</span>
+                    </div>
+                    <p>Crispy rolls filled with vegetables and served with sweet chili sauce</p>
+                </div>
+
+                <!-- American Cuisine -->
+                <div class="menu-item" data-category="american">
+                    <div class="menu-item-header">
+                        <h3>Classic Burger</h3>
+                        <span class="price">$14.99</span>
+                    </div>
+                    <p>Juicy beef patty with lettuce, tomato, onion, and pickles on a brioche bun</p>
+                </div>
+
+                <div class="menu-item" data-category="american">
+                    <div class="menu-item-header">
+                        <h3>Mac and Cheese</h3>
+                        <span class="price">$12.99</span>
+                    </div>
+                    <p>Creamy pasta with cheddar cheese and breadcrumb topping</p>
+                </div>
+
+                <div class="menu-item" data-category="american">
+                    <div class="menu-item-header">
+                        <h3>BBQ Ribs</h3>
+                        <span class="price">$22.99</span>
+                    </div>
+                    <p>Slow-cooked pork ribs with house-made BBQ sauce</p>
+                </div>
+
+                <!-- Dutch Cuisine -->
+                <div class="menu-item" data-category="dutch">
+                    <div class="menu-item-header">
+                        <h3>Stamppot</h3>
+                        <span class="price">$15.99</span>
+                    </div>
+                    <p>Mashed potatoes with kale and sausage, topped with gravy</p>
+                </div>
+
+                <div class="menu-item" data-category="dutch">
+                    <div class="menu-item-header">
+                        <h3>Poffertjes</h3>
+                        <span class="price">$8.99</span>
+                    </div>
+                    <p>Mini pancakes served with powdered sugar and butter</p>
+                </div>
+
+                <div class="menu-item" data-category="dutch">
+                    <div class="menu-item-header">
+                        <h3>Stroopwafel</h3>
+                        <span class="price">$6.99</span>
+                    </div>
+                    <p>Thin waffle with caramel syrup filling</p>
+                </div>
+
+                <!-- German Cuisine -->
+                <div class="menu-item" data-category="german">
+                    <div class="menu-item-header">
+                        <h3>Schnitzel</h3>
+                        <span class="price">$18.99</span>
+                    </div>
+                    <p>Breaded and fried veal cutlet served with potato salad</p>
+                </div>
+
+                <div class="menu-item" data-category="german">
+                    <div class="menu-item-header">
+                        <h3>Bratwurst</h3>
+                        <span class="price">$14.99</span>
+                    </div>
+                    <p>Grilled German sausage with sauerkraut and mustard</p>
+                </div>
+
+                <div class="menu-item" data-category="german">
+                    <div class="menu-item-header">
+                        <h3>Black Forest Cake</h3>
+                        <span class="price">$8.99</span>
+                    </div>
+                    <p>Rich chocolate cake with cherries and cream</p>
+                </div>
+
+                <!-- UK Cuisine -->
+                <div class="menu-item" data-category="uk">
+                    <div class="menu-item-header">
+                        <h3>Fish and Chips</h3>
+                        <span class="price">$16.99</span>
+                    </div>
+                    <p>Battered cod with crispy fries and mushy peas</p>
+                </div>
+
+                <div class="menu-item" data-category="uk">
+                    <div class="menu-item-header">
+                        <h3>Shepherd's Pie</h3>
+                        <span class="price">$15.99</span>
+                    </div>
+                    <p>Ground lamb with vegetables topped with mashed potatoes</p>
+                </div>
+
+                <div class="menu-item" data-category="uk">
+                    <div class="menu-item-header">
+                        <h3>Victoria Sponge</h3>
+                        <span class="price">$7.99</span>
+                    </div>
+                    <p>Classic sponge cake with jam and cream filling</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Bella Cucina</h4>
+                    <p>Bringing the world's flavors to your table since 1995</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Hours</h4>
+                    <p>Mon-Fri: 11:00 AM - 10:00 PM</p>
+                    <p>Sat-Sun: 10:00 AM - 11:00 PM</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>123 Italian Street</p>
+                    <p>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Bella Cucina. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
